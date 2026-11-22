@@ -27,7 +27,6 @@ X68000・PC-8801 などのレトロPCで遊ぶための、ハードウェアと�
 |---|---|
 | [panicCreationKit](https://github.com/yagennankoz/panicCreationKit) | PC 上の素材から X68000 用アニメ再生システム「ぱにっく」のデータを作るツール群 |
 | [RogueClone2X68k](https://github.com/yagennankoz/RogueClone2X68k) | ローグ・クローンII の X68000 / X68000 Z ビルド |
-| [eject](https://github.com/yagennankoz/eject) | X68000 でフロッピーディスクをイジェクトするコマンド |
 
 #### 🕹️ ゲームコントローラ
 
