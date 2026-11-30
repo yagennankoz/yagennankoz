@@ -28,6 +28,13 @@ X68000・PC-8801 などのレトロPCで遊ぶための、ハードウェアと�
 | [panicCreationKit](https://github.com/yagennankoz/panicCreationKit) | PC 上の素材から X68000 用アニメ再生システム「ぱにっく」のデータを作るツール群 |
 | [RogueClone2X68k](https://github.com/yagennankoz/RogueClone2X68k) | ローグ・クローンII の X68000 / X68000 Z ビルド |
 
+#### 💾 PC-8801 ソフトウェア
+
+| リポジトリ | 内容 |
+|---|---|
+| [Rogue88n_C2](https://github.com/yagennankoz/Rogue88n_C2) | ローグ・クローンII の PC-8801 移植版（ディスク版） |
+| [Rogue88n_544](https://github.com/yagennankoz/Rogue88n_544) | Rogue 5.4.4 の PC-8801 移植版（ディスク版） |
+
 #### 🕹️ ゲームコントローラ
 
 | リポジトリ | 内容 |
