@@ -49,7 +49,7 @@ X68000・PC-8801 などのレトロPCで遊ぶための、ハードウェアと�
 | [Classify8](https://github.com/yagennankoz/Classify8) | Windows 用ファイル自動振り分けツール |
 | [RogueClone2Pi](https://github.com/yagennankoz/RogueClone2Pi) | ローグ・クローンII UTF-8 版の Raspberry Pi 向け修正版 |
 
-🗡️ ローグ・クローンII の移植版（X68000 版・Raspberry Pi 版）のまとめ → https://yagennankoz.github.io/rogue/
+🗡️ ローグの移植版（Rogue 5.4.4・ローグ・クローンII ／ PC-8801・X68000・Raspberry Pi）のまとめ → https://yagennankoz.github.io/rogue/
 
 ---
 
